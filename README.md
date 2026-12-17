@@ -52,3 +52,16 @@ Built by [Nicolas Araújo](https://github.com/devniczin) — AI Website Builder 
 - Website: [pawzioshop.com](https://www.pawzioshop.com)
 - Email: [araujosfcontato@gmail.com](mailto:araujosfcontato@gmail.com)
 - LinkedIn: [linkedin.com/in/nicolasaraujocc](https://www.linkedin.com/in/nicolasaraujocc/)
+
+
+## Input / Process / Output
+
+- **Input:** A product, the problem it solves, and its main benefit.
+- **Process:** Template assembly that fills the inputs into fixed content templates.
+- **Output:** A hook, caption, hashtags, and cover text, flagged `review_required` for human review before publishing.
+
+## Limitations
+
+- Template-based only — wording follows the fixed templates.
+- Hashtags are fixed, not researched or trending.
+- No API integration; nothing is published automatically.
